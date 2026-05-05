@@ -105,26 +105,8 @@ This project solves that by:
 
 ## 📂 Project Structure
 
-StockSense-LSTM/
-│
-├── Core/
-│   ├── data_loader.py
-│   └── model.py
-│
-├── Dashboard/
-│   └── app.py
-│
-├── Data/
-│   └── stock_data.csv
-│
-├── models/
-│   └── lstm_model.weights.h5
-│
-├── config.json
-├── main.py
-├── requirements.txt
-└── README.md
-```
+<img width="877" height="699" alt="image" src="https://github.com/user-attachments/assets/c1909ee8-f3c3-456a-82ac-4846be11c732" />
+
 
 
 ## ⚙️ Installation & Setup
