@@ -1,0 +1,8 @@
+tensorflow
+pandas
+numpy
+matplotlib
+#1. Run Dashboard
+streamlit run Dashboard/app.py
+#Run Model (without dashboard)
+python main.py
